@@ -1,16 +1,5 @@
-# The Unfolding Truth About Healing — TUTAH
+# The Unfolding Truth About Healing - Soraya Bien-Aime
 
-Corrected version for GitHub + Netlify (tutah-btqe.netlify.app)
-
-## What's in this version
-- Only ONE 'Words for the journey within.' section
-- Hero: 'Where unspoken words become wings.' + 'A collection of poetry inviting readers to reflect on past wounds, find language for difficult emotions and make room for inner peace.'
-- About the Book rewritten (no repetition)
-- New 'Inside the Book' section
-- All 19 Amazon reviews, verbatim
-- 5 languages: English | Kreyol Ayisyen | Francais | Espanol | Korean
-- Disclaimer in all 5 languages: This book is presented as literature, not medical or mental health treatment.
-
-## Deploy
-- Push these files to your GitHub repo connected to Netlify, or drag the folder into Netlify Deploys.
-- Main file: index.html
+Preserved website. Deploy: Netlify drag this folder, publish `.`. Custom domain healingbysaba.org + www.healingbysaba.org, add both in Netlify, Verify DNS + Renew certificate. DNS DreamHost: @ A 75.2.60.5, www CNAME tutah.netlify.app
+Structure: index.html, assets/book-cover.jpg, assets/soraya-bien-aime.jpg, assets/soraya-avatar.png
+Notes: Contact form local draft only. Reviews rating info only. Book as literature, not medical treatment. Months and proper names capitalized. Last name Bien-Aime.
